@@ -124,6 +124,15 @@ export interface PushResult {
 	dryRun: boolean;
 }
 
+export interface ProposalSummary {
+	id: string;
+	title: string;
+	intent: string;
+	baseVersion: string;
+	status: "open" | "selected" | "rejected" | "published" | "needs_update";
+	createdAt: string;
+}
+
 export interface UpdateInfo {
 	name: string;
 	localVersion: string;

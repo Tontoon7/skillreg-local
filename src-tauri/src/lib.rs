@@ -53,6 +53,7 @@ pub fn run() {
             commands::auth::whoami,
             commands::auth::logout,
             commands::auth::open_url,
+            commands::collaboration::propose_skill_change,
             commands::local::scan_local_skills,
             commands::skills::list_skills,
             commands::skills::get_skill,

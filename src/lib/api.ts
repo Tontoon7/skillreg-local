@@ -5,6 +5,7 @@ import type {
 	LocalSkill,
 	PaginatedSkills,
 	PollResponse,
+	ProposalSummary,
 	PushResult,
 	SearchResponse,
 	SkillDetail,
@@ -56,6 +57,13 @@ export const pushSkill = (params: {
 	tag?: string;
 	dryRun: boolean;
 }) => invoke<PushResult>("push_skill", params);
+
+export const proposeSkillChange = (params: {
+	org: string;
+	dirPath: string;
+	title: string;
+	intent: string;
+}) => invoke<ProposalSummary>("propose_skill_change", params);
 
 export const uninstallSkill = (name: string, agent: string, scope: string, projectDir?: string) =>
 	invoke<boolean>("uninstall_skill", { name, agent, scope, projectDir });
