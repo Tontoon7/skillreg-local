@@ -1,0 +1,1 @@
+/Users/axel/Documents/skillreg/.agents/product-marketing.md
